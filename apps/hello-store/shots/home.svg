@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#0b0e13"/>
+  <rect x="24" y="24" width="300" height="44" rx="12" fill="#141821"/>
+  <rect x="24" y="88" width="592" height="120" rx="14" fill="#3f9e6e"/>
+  <text x="48" y="140" font-family="sans-serif" font-size="26" fill="#ffffff">Hello Store</text>
+  <text x="48" y="172" font-family="sans-serif" font-size="15" fill="#d9e2ff">Installed from the catalog, checked all the way.</text>
+  <rect x="24" y="228" width="180" height="92" rx="12" fill="#141821"/>
+  <rect x="44" y="248" width="56" height="56" rx="12" fill="#74cfa0"/>
+  <text x="44" y="340" font-family="sans-serif" font-size="0" fill="#ffffff"></text>
+</svg>

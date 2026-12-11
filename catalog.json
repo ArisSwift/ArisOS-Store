@@ -13,7 +13,14 @@
       "released": "2026-12-11",
       "featured": true,
       "url": "apps/hello-store.zip",
-      "sha256": "d5527834f478dfbb170bc8411bed44ec8d0a488ab4768a03e429329ce19ecf1a"
+      "sha256": "d5527834f478dfbb170bc8411bed44ec8d0a488ab4768a03e429329ce19ecf1a",
+      "media": [
+        {
+          "kind": "image",
+          "src": "apps/hello-store/shots/home.svg",
+          "caption": "Hello Store, installed and saying hello"
+        }
+      ]
     }
   ]
 }
