@@ -4,8 +4,8 @@
       "id": "hello-store",
       "name": "Hello Store",
       "desc": "A tiny throwaway app that proves the Store installs for real. Uninstall it when you are done smiling at it.",
-      "version": "1.0",
-      "size_bytes": 843,
+      "version": "1.1",
+      "size_bytes": 850,
       "creator": "Aris Swift",
       "category": "Tools",
       "letter": "H",
@@ -13,7 +13,7 @@
       "released": "2026-12-11",
       "featured": true,
       "url": "apps/hello-store.zip",
-      "sha256": "d5527834f478dfbb170bc8411bed44ec8d0a488ab4768a03e429329ce19ecf1a",
+      "sha256": "0cde8f07178fa1c7426b81054ee3f7d3c95d76b713f983c75868515d5432cb7d",
       "media": [
         {
           "kind": "image",
