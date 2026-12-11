@@ -20,7 +20,8 @@
           "src": "apps/hello-store/shots/home.svg",
           "caption": "Hello Store, installed and saying hello"
         }
-      ]
+      ],
+      "icon": "apps/hello-store/icon.svg"
     },
     {
       "id": "notes",
@@ -35,7 +36,8 @@
       "released": "2026-12-11",
       "featured": false,
       "url": "apps/notes.zip",
-      "sha256": "36b4c368bee5219c17a51c5d93d9d6f37c85854c1e220b10be6abb2651ee33f9"
+      "sha256": "36b4c368bee5219c17a51c5d93d9d6f37c85854c1e220b10be6abb2651ee33f9",
+      "icon": "apps/notes/icon.svg"
     }
   ]
 }
