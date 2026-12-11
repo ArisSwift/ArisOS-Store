@@ -26,8 +26,8 @@
       "id": "notes",
       "name": "Notes",
       "desc": "Multiple notes as real markdown files in Documents/Notes on your drive, with a live-rendered preview, tickable to-dos gathered across every note, and a calendar for dated tasks and events. Formatting layers: ***bold italic***, ~strike~, _underline_, |cards| and ||hidden|| spoilers.",
-      "version": "1.6",
-      "size_bytes": 15645,
+      "version": "1.7",
+      "size_bytes": 15700,
       "creator": "Aris Swift",
       "category": "Productivity",
       "letter": "N",
@@ -35,7 +35,7 @@
       "released": "2026-12-11",
       "featured": false,
       "url": "apps/notes.zip",
-      "sha256": "63c59c47f2200ed7db9bff5be687046184d8580e5d62ba1d695d12d2d8da3cd3"
+      "sha256": "8b2c4272aaa800a72d76e28ee904ce4b01adda3690937a7b99af2f7ab745b03e"
     }
   ]
 }
