@@ -21,6 +21,21 @@
           "caption": "Hello Store, installed and saying hello"
         }
       ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "desc": "Multiple notes as real markdown files in Documents/Notes on your drive, with a live-rendered preview, tickable to-dos gathered across every note, and a calendar for dated tasks and events. Formatting layers: ***bold italic***, ~strike~, _underline_, |cards| and ||hidden|| spoilers.",
+      "version": "1.0",
+      "size_bytes": 12165,
+      "creator": "Aris Swift",
+      "category": "Productivity",
+      "letter": "N",
+      "gradient": "linear-gradient(160deg,#f3ead9,#fdf6ea)",
+      "released": "2026-12-11",
+      "featured": false,
+      "url": "apps/notes.zip",
+      "sha256": "57795eaf4380c07f98888b3314cecc942c060319c9e66ed788d241a2082cdcda"
     }
   ]
 }
