@@ -17,7 +17,12 @@ is no server and no build.
 
 ## Adding an app
 
-1. Zip the app folder's contents (not the folder) into `apps/<id>.zip`.
+Build first, then publish: compile the app (TypeScript to JavaScript and
+whatever else it needs) before zipping, so the zip holds finished files.
+The Store never builds anything; it downloads, checks the checksum,
+unpacks, and installs.
+
+1. Zip the built app folder's contents (not the folder) into `apps/<id>.zip`.
 2. `sha256sum apps/<id>.zip` and put the hash in the catalog entry.
 3. Add the entry to `catalog.json`, commit, and push.
 
