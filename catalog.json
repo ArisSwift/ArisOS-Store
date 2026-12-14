@@ -37,7 +37,7 @@
       "featured": false,
       "url": "apps/notes.zip",
       "sha256": "36b4c368bee5219c17a51c5d93d9d6f37c85854c1e220b10be6abb2651ee33f9",
-      "icon": "apps/notes/icon.svg"
+      "icon": "apps/notes/icon.png"
     },
     {
       "id": "hyperframes",
