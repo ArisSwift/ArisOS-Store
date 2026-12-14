@@ -43,8 +43,8 @@
       "id": "hyperframes",
       "name": "HyperFrames",
       "desc": "HyperFrames Studio inside ArisOS: make and render videos from the app window, renders land in your Videos folder, and the assistant can use its tools with your approval.",
-      "version": "1.0",
-      "size_bytes": 68800,
+      "version": "1.1",
+      "size_bytes": 70105,
       "creator": "Aris Swift",
       "category": "Video",
       "letter": "H",
@@ -52,7 +52,7 @@
       "released": "2026-12-14",
       "featured": false,
       "url": "apps/hyperframes.zip",
-      "sha256": "1bd1b9e040d891c8822b2ce7a1527236dd95dc9c90163b10e850bc8ad44e3a6b",
+      "sha256": "7ba6c7c5422093c31d97c6dd81e80ad98787b233aa89488d14ebb4a75c01c5a6",
       "icon": "apps/hyperframes/icon.png"
     }
   ]
