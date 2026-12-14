@@ -42,7 +42,7 @@
     {
       "id": "hyperframes",
       "name": "HyperFrames",
-      "desc": "HyperFrames Studio inside ArisOS: make and render videos from the app window, renders land in your Videos folder, and Ethel can use its tools with your approval.",
+      "desc": "HyperFrames Studio inside ArisOS: make and render videos from the app window, renders land in your Videos folder, and the assistant can use its tools with your approval.",
       "version": "1.0",
       "size_bytes": 68800,
       "creator": "Aris Swift",
