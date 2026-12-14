@@ -38,6 +38,22 @@
       "url": "apps/notes.zip",
       "sha256": "36b4c368bee5219c17a51c5d93d9d6f37c85854c1e220b10be6abb2651ee33f9",
       "icon": "apps/notes/icon.svg"
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "desc": "HyperFrames Studio inside ArisOS: make and render videos from the app window, renders land in your Videos folder, and Ethel can use its tools with your approval.",
+      "version": "1.0",
+      "size_bytes": 68800,
+      "creator": "Aris Swift",
+      "category": "Video",
+      "letter": "H",
+      "gradient": "linear-gradient(135deg,#37d67a,#2fb9e8 55%,#e77fd7)",
+      "released": "2026-12-14",
+      "featured": false,
+      "url": "apps/hyperframes.zip",
+      "sha256": "1bd1b9e040d891c8822b2ce7a1527236dd95dc9c90163b10e850bc8ad44e3a6b",
+      "icon": "apps/hyperframes/icon.png"
     }
   ]
 }
